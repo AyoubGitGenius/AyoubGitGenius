@@ -1,4 +1,5 @@
 Hey, I'm Tribak 👋
+
 CS student · Project lead · Builder · Tétouan, Morocco
 
 // who i am
@@ -19,31 +20,45 @@ On-device AI
 Also preparing for a summer observation internship focused on full-stack development.
 
 // tools & stack
+
 Mobile & Frontend
+
 React Native
-Expo
-React
-Figma
+| Expo
+| React
+| Figma
+
 Backend & DB
+
 Spring Boot
-MySQL
-Python
-AI / ML
-Scikit-learn
-NumPy
-Pandas
+| MySQL
+| Python
+| AI / ML
+| Scikit-learn
+| NumPy
+| Pandas
+ 
 Tools & Workflow
+
 Git
-VS Code
-Overleaf
-LaTeX
+| VS Code
+| Overleaf
+| LaTeX
 
 // reach me
-email
+
+email :
+
 atribak05@gmail.com
-linkedin
+
+linkedin :
+
 https://www.linkedin.com/in/ayoub-tribak-64884a287/
-github
+
+github :
+
 https://github.com/AyoubGitGenius/AyoubGitGenius
-location
+
+location :
+
 Tétouan, Morocco
